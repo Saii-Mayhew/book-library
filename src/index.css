@@ -1,0 +1,4 @@
+body { font-family: sans-serif; max-width: 800px; margin: auto; padding: 16px; }
+nav { display: flex; gap: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 16px; }
